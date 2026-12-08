@@ -11,7 +11,7 @@
   "main": "gulpfile.js",
   "devDependencies": {
     "breakpoint-sass": "github:at-import/breakpoint",
-    "gulp": "^4.0.2",
+    "gulp": "^5.0.1",
     "gulp-cached": "^1.1.1",
     "gulp-cheerio": "^1.0.0",
     "gulp-if": "^3.0.0",
